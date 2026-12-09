@@ -1,0 +1,6 @@
+CustomerTier,Customers,Revenue,AvgInvoices,AvgDaysSinceLast
+1 Champion,30,2613973.0,36.2,16.0
+"2 At Risk (valuable, gone quiet)",4,106147.0,10.3,176.0
+3 Loyal,26,818247.0,13.8,33.0
+4 Occasional,51,626424.0,5.7,59.0
+5 Inactive,7,57131.0,3.6,352.0

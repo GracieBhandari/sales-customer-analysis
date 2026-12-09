@@ -1,0 +1,6 @@
+CheckName,Problems
+Invoices with no matching customer,0
+Invoices with no matching product line,0
+Duplicate invoice IDs,0
+Negative or zero amounts,0
+Invoice before customer start date,0

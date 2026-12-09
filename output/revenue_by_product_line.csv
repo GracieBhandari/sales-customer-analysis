@@ -1,0 +1,7 @@
+ProductLine,Category,Invoices,Revenue,ActualMarginPct,TargetMarginPct
+Electronics,Durables,443,1504348.0,21.9,22.0
+Office Furniture,Durables,171,1050524.0,29.7,30.0
+Appliances,Durables,162,659446.0,25.2,25.0
+Software Subscriptions,Recurring,274,653695.0,55.0,55.0
+Office Supplies,Consumables,592,304963.0,34.8,35.0
+Accessories,Consumables,158,48947.0,40.0,40.0

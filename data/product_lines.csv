@@ -1,0 +1,7 @@
+ProductLineID,ProductLine,Category,TargetMargin
+P1,Software Subscriptions,Recurring,0.55
+P2,Office Supplies,Consumables,0.35
+P3,Office Furniture,Durables,0.3
+P4,Electronics,Durables,0.22
+P5,Appliances,Durables,0.25
+P6,Accessories,Consumables,0.4

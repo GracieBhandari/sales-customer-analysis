@@ -1,0 +1,121 @@
+CustomerID,CustomerName,Segment,Region,AccountTier,CustomerSince,RepID
+CU0001,Metro Design Co 001,Small Business,West,Key Account,2023-05-20,R3
+CU0002,Bayview Distributors 002,Wholesale,West,Standard,2022-11-11,R1
+CU0003,Bayview College 003,Education,West,Standard,2023-01-17,R1
+CU0004,Canyon School District 004,Education,South,Key Account,2026-01-27,R1
+CU0005,Orange Wholesale 005,Wholesale,East,Standard,2023-04-14,R3
+CU0006,Summit Distributors 006,Wholesale,East,Standard,2026-05-12,R1
+CU0007,Canyon Distributors 007,Wholesale,South,Standard,2022-11-15,R4
+CU0008,Canyon Consulting 008,Small Business,Central,Key Account,2025-02-23,R2
+CU0009,Orange Corporation 009,Corporate,South,Standard,2025-10-04,R4
+CU0010,Harbor Studio 010,Small Business,South,Standard,2025-12-14,R2
+CU0011,Pacific Market 011,Retail Chain,West,Standard,2024-11-25,R3
+CU0012,Valley Design Co 012,Small Business,South,Standard,2026-06-08,R4
+CU0013,Orange Holdings 013,Corporate,West,Standard,2023-01-23,R4
+CU0014,Metro Design Co 014,Small Business,Central,Standard,2026-07-22,R3
+CU0015,Harbor College 015,Education,West,Standard,2025-12-18,R2
+CU0016,Metro County Offices 016,Government,South,Standard,2023-12-05,R4
+CU0017,Summit Wholesale 017,Wholesale,Central,Standard,2024-02-05,R3
+CU0018,Coastal Civic Center 018,Government,West,Key Account,2024-09-02,R2
+CU0019,Canyon Group 019,Corporate,Central,Key Account,2025-04-04,R4
+CU0020,Canyon Trading Co 020,Wholesale,Central,Standard,2024-08-10,R1
+CU0021,Bayview Outlets 021,Retail Chain,South,Standard,2026-05-09,R1
+CU0022,Metro Stores 022,Retail Chain,East,Key Account,2026-02-04,R4
+CU0023,Valley Academy 023,Education,West,Key Account,2023-02-26,R1
+CU0024,Pacific Studio 024,Small Business,East,Standard,2025-12-23,R2
+CU0025,Valley City Hall 025,Government,Central,Standard,2023-12-14,R1
+CU0026,Golden Outlets 026,Retail Chain,Central,Key Account,2025-02-24,R3
+CU0027,Golden City Hall 027,Government,East,Standard,2024-01-09,R2
+CU0028,Summit Trading Co 028,Wholesale,West,Standard,2024-07-25,R3
+CU0029,Orange City Hall 029,Government,Central,Standard,2023-01-18,R3
+CU0030,Bayview Academy 030,Education,Central,Standard,2025-07-10,R2
+CU0031,Coastal School District 031,Education,South,Standard,2024-10-13,R1
+CU0032,Golden Holdings 032,Corporate,East,Standard,2024-02-08,R3
+CU0033,Valley Outlets 033,Retail Chain,West,Key Account,2026-08-04,R4
+CU0034,Coastal College 034,Education,West,Standard,2024-06-06,R3
+CU0035,Harbor County Offices 035,Government,East,Standard,2023-01-05,R2
+CU0036,Valley Stores 036,Retail Chain,South,Standard,2026-02-07,R1
+CU0037,Summit Civic Center 037,Government,West,Standard,2023-06-06,R2
+CU0038,Golden Trading Co 038,Wholesale,Central,Key Account,2025-11-17,R1
+CU0039,Harbor Corporation 039,Corporate,East,Standard,2026-08-11,R2
+CU0040,Orange School District 040,Education,Central,Standard,2022-09-11,R3
+CU0041,Metro Studio 041,Small Business,West,Standard,2025-08-03,R3
+CU0042,Canyon Market 042,Retail Chain,South,Standard,2026-04-02,R2
+CU0043,Bayview Trading Co 043,Wholesale,West,Standard,2023-05-22,R2
+CU0044,Summit Distributors 044,Wholesale,East,Standard,2022-07-24,R1
+CU0045,Valley Trading Co 045,Wholesale,South,Standard,2022-11-19,R1
+CU0046,Coastal Distributors 046,Wholesale,Central,Key Account,2022-11-09,R4
+CU0047,Harbor Wholesale 047,Wholesale,Central,Standard,2022-09-11,R2
+CU0048,Golden City Hall 048,Government,South,Standard,2024-02-03,R2
+CU0049,Orange City Hall 049,Government,East,Standard,2025-06-21,R2
+CU0050,Metro Outlets 050,Retail Chain,Central,Key Account,2023-03-22,R4
+CU0051,Orange Group 051,Corporate,East,Standard,2023-09-24,R3
+CU0052,Summit College 052,Education,East,Standard,2023-12-16,R1
+CU0053,Summit Market 053,Retail Chain,East,Standard,2025-04-08,R4
+CU0054,Coastal Consulting 054,Small Business,Central,Standard,2024-11-24,R1
+CU0055,Golden Consulting 055,Small Business,West,Standard,2025-08-23,R3
+CU0056,Harbor Distributors 056,Wholesale,West,Standard,2022-11-24,R1
+CU0057,Summit College 057,Education,Central,Standard,2024-01-20,R4
+CU0058,Harbor County Offices 058,Government,West,Standard,2024-05-15,R2
+CU0059,Orange Stores 059,Retail Chain,West,Standard,2022-12-11,R1
+CU0060,Harbor Wholesale 060,Wholesale,West,Standard,2023-10-14,R3
+CU0061,Orange Trading Co 061,Wholesale,East,Key Account,2024-11-17,R1
+CU0062,Pacific School District 062,Education,East,Standard,2024-01-03,R3
+CU0063,Orange Wholesale 063,Wholesale,East,Key Account,2023-09-10,R3
+CU0064,Pacific Corporation 064,Corporate,East,Standard,2022-08-16,R2
+CU0065,Metro Market 065,Retail Chain,South,Standard,2023-02-18,R4
+CU0066,Coastal Distributors 066,Wholesale,Central,Key Account,2024-04-06,R4
+CU0067,Summit Studio 067,Small Business,West,Standard,2022-11-04,R3
+CU0068,Pacific Stores 068,Retail Chain,South,Standard,2023-06-15,R3
+CU0069,Orange Distributors 069,Wholesale,South,Standard,2023-11-24,R4
+CU0070,Valley Holdings 070,Corporate,Central,Standard,2024-01-06,R2
+CU0071,Pacific Consulting 071,Small Business,South,Standard,2023-07-25,R2
+CU0072,Pacific School District 072,Education,Central,Standard,2025-05-14,R2
+CU0073,Pacific Outlets 073,Retail Chain,West,Key Account,2025-10-29,R1
+CU0074,Summit Trading Co 074,Wholesale,South,Standard,2025-07-03,R4
+CU0075,Canyon Academy 075,Education,East,Standard,2024-02-17,R2
+CU0076,Canyon Distributors 076,Wholesale,East,Key Account,2025-05-13,R2
+CU0077,Harbor County Offices 077,Government,South,Standard,2024-07-23,R1
+CU0078,Coastal County Offices 078,Government,Central,Key Account,2025-07-08,R1
+CU0079,Harbor City Hall 079,Government,South,Key Account,2025-06-27,R3
+CU0080,Coastal School District 080,Education,South,Standard,2026-08-17,R4
+CU0081,Orange Group 081,Corporate,East,Key Account,2025-03-23,R3
+CU0082,Orange Design Co 082,Small Business,East,Key Account,2026-03-11,R4
+CU0083,Harbor Design Co 083,Small Business,East,Standard,2026-04-22,R3
+CU0084,Orange County Offices 084,Government,South,Standard,2025-06-07,R1
+CU0085,Orange Distributors 085,Wholesale,South,Standard,2023-08-28,R1
+CU0086,Orange Wholesale 086,Wholesale,East,Standard,2025-01-21,R2
+CU0087,Harbor Group 087,Corporate,Central,Standard,2025-10-18,R2
+CU0088,Bayview Wholesale 088,Wholesale,West,Standard,2026-01-29,R2
+CU0089,Metro Stores 089,Retail Chain,East,Standard,2025-04-06,R4
+CU0090,Summit Outlets 090,Retail Chain,Central,Standard,2024-03-25,R1
+CU0091,Valley Consulting 091,Small Business,South,Key Account,2022-07-19,R1
+CU0092,Orange County Offices 092,Government,West,Standard,2024-02-29,R1
+CU0093,Orange Studio 093,Small Business,Central,Standard,2024-12-08,R2
+CU0094,Metro Academy 094,Education,Central,Standard,2024-01-11,R4
+CU0095,Metro Corporation 095,Corporate,East,Standard,2026-01-28,R1
+CU0096,Golden City Hall 096,Government,East,Standard,2024-11-03,R3
+CU0097,Bayview Stores 097,Retail Chain,East,Standard,2022-10-24,R3
+CU0098,Orange Design Co 098,Small Business,Central,Standard,2024-03-16,R2
+CU0099,Bayview Design Co 099,Small Business,South,Key Account,2025-03-31,R1
+CU0100,Golden Academy 100,Education,East,Standard,2025-05-06,R3
+CU0101,Summit Market 101,Retail Chain,East,Key Account,2024-12-07,R3
+CU0102,Valley Distributors 102,Wholesale,Central,Key Account,2023-01-18,R1
+CU0103,Metro County Offices 103,Government,East,Standard,2024-11-07,R3
+CU0104,Orange Corporation 104,Corporate,Central,Key Account,2025-05-01,R1
+CU0105,Metro Consulting 105,Small Business,South,Standard,2023-12-06,R3
+CU0106,Pacific Holdings 106,Corporate,South,Standard,2023-04-02,R4
+CU0107,Metro Corporation 107,Corporate,South,Standard,2022-12-12,R2
+CU0108,Summit Group 108,Corporate,West,Standard,2023-10-17,R4
+CU0109,Pacific Group 109,Corporate,East,Key Account,2025-08-18,R3
+CU0110,Orange Academy 110,Education,South,Standard,2026-01-19,R1
+CU0111,Orange Corporation 111,Corporate,East,Standard,2022-12-07,R2
+CU0112,Pacific Trading Co 112,Wholesale,Central,Standard,2022-07-18,R3
+CU0113,Coastal Consulting 113,Small Business,East,Standard,2026-02-25,R1
+CU0114,Orange Stores 114,Retail Chain,West,Standard,2026-06-28,R1
+CU0115,Metro Consulting 115,Small Business,East,Standard,2023-10-25,R3
+CU0116,Valley City Hall 116,Government,South,Standard,2024-11-23,R1
+CU0117,Coastal College 117,Education,East,Key Account,2025-04-26,R3
+CU0118,Canyon Consulting 118,Small Business,East,Standard,2023-02-24,R4
+CU0119,Pacific Market 119,Retail Chain,East,Standard,2026-04-08,R1
+CU0120,Canyon School District 120,Education,South,Key Account,2022-09-02,R2

@@ -1,0 +1,16 @@
+Rank,CustomerName,Segment,Region,Invoices,LastPurchase,Revenue,CumulativeSharePct
+1,Coastal College 117,Education,East,156,2026-11-30,356478.0,8.4
+2,Orange Wholesale 005,Wholesale,East,104,2026-11-27,220722.0,13.7
+3,Orange Wholesale 063,Wholesale,East,81,2026-11-30,215006.0,18.8
+4,Orange Corporation 104,Corporate,Central,56,2026-11-24,139839.0,22.1
+5,Canyon School District 120,Education,South,40,2026-11-25,108786.0,24.7
+6,Harbor Group 087,Corporate,Central,41,2026-11-30,98113.0,27.0
+7,Golden Outlets 026,Retail Chain,Central,30,2026-11-05,89991.0,29.1
+8,Valley Distributors 102,Wholesale,Central,31,2026-11-30,89956.0,31.2
+9,Summit Market 101,Retail Chain,East,46,2026-11-26,85734.0,33.3
+10,Orange Trading Co 061,Wholesale,East,35,2026-11-09,81205.0,35.2
+11,Orange Group 081,Corporate,East,42,2026-11-18,80560.0,37.1
+12,Pacific School District 062,Education,East,28,2026-11-10,72474.0,38.8
+13,Coastal Distributors 066,Wholesale,Central,31,2026-11-27,70888.0,40.5
+14,Valley Academy 023,Education,West,25,2026-10-14,64130.0,42.0
+15,Canyon Trading Co 020,Wholesale,Central,24,2026-09-04,60349.0,43.4
