@@ -16,6 +16,11 @@ CSV files ──> SQLite database ──> 11 SQL analysis queries ──> summar
 ```
 SQL is the main skill here. Python is only used to run the SQL and write the Excel file.
 
+## Report layout preview
+![Report layout preview](output/report_preview.png)
+
+*Layout preview generated from the project's query results (Python/matplotlib). The Power BI build steps and DAX measures are in the `powerbi/` folder.*
+
 ## Folder structure
 ```
 sales-customer-analysis/
